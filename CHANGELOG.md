@@ -2,6 +2,7 @@
 
 - Migrates the Android plugin to built-in Kotlin while keeping JVM 17 bytecode.
 - Requires Flutter 3.44 and Dart 3.12 or later.
+- Supports Swift Package Manager and ARM64 simulators on iOS.
 
 ## [0.0.1] initial commit
 ## [0.1.0] publish at pub.dev
